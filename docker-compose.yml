@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    ports:
+      - "7860:7860"   # Streamlit UI
+      - "8000:8000"   # FastAPI (docs at /docs)
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data   # your PDFs + the persisted ChromaDB index

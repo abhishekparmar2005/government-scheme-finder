@@ -1,0 +1,24 @@
+[
+  {
+    "question": "Who is eligible for the Demo Farmer Support Scheme?",
+    "expected_source": "demo_farmer",
+    "expected_keywords": ["2 hectares"],
+    "answerable": true
+  },
+  {
+    "question": "What documents are needed for the farmer scheme?",
+    "expected_source": "demo_farmer",
+    "expected_keywords": ["Aadhaar", "passbook"],
+    "answerable": true
+  },
+  {
+    "question": "छात्रवृत्ति के लिए कौन पात्र है?",
+    "expected_source": "demo_scholarship",
+    "expected_keywords": ["2 लाख"],
+    "answerable": true
+  },
+  {
+    "question": "What is the weather in Delhi today?",
+    "answerable": false
+  }
+]

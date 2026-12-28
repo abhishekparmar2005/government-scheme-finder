@@ -1,0 +1,10 @@
+**
+!requirements.txt
+!start.sh
+!app/
+!app/*.py
+!ui/
+!ui/*.py
+!data/
+!data/pdfs/
+!data/pdfs/*.pdf

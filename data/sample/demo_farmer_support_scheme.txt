@@ -1,0 +1,13 @@
+Demo Farmer Support Scheme (FICTIONAL - for testing the application only)
+
+Overview
+The Demo Farmer Support Scheme is a made-up scheme used to test this application. It provides yearly income support of Rupees 6000 to small farmer families, paid in three equal instalments.
+
+Eligibility
+Farmer families owning up to 2 hectares of cultivable land are eligible. Government employees and income tax payers are not eligible.
+
+Documents required
+Aadhaar card, land ownership record and a bank account passbook.
+
+How to apply
+Applicants can register at the village service centre or on the demo portal.

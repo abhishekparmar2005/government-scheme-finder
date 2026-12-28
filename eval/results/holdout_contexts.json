@@ -1,0 +1,681 @@
+{
+  "H1": {
+    "id": "H1",
+    "question": "How many annual instalments does PM-KISAN use?",
+    "category": "English",
+    "errors": [],
+    "attempts": 1,
+    "hits": [
+      {
+        "text": "ly received ₹6,000 annually under PM-KISAN. • Agricultural spending focused mainly on ploughing, fertilisers, and seeds. • Paddy yield was 3.08% higher on beneficiary farms as compared to non-beneficiary farms. • Wheat yield was 1.93% higher on beneficiary farms as compared to non-beneficiary farms. • Beneficiary households recorded higher net farm income than non-beneficiaries. • This represented a 9.85% increase in household farm income. PM-KISAN improved farmers’ liquidity and supported the purchase of agricultural inputs. This has enhanced farmers’ risk-taking capacity and supported agricultural production. The PM-KISAN Fund Transfer Journey",
+        "metadata": {
+          "page": 3,
+          "source": "pm_kisan_overview_en.pdf",
+          "scheme": "pm kisan overview en"
+        },
+        "score": 0.4607572555541992
+      },
+      {
+        "text": "for delivering financial support directly to farmers. More than 23 percent of beneficiaries are women, which highlights the inclusive outreach of this scheme. Case Study: Impact of PM-KISAN on Farm Income in Uttar Pradesh The Agro-Economic Research Centre, University of Allahabad, conducted a study in 2022, sponsored by the Ministry of Agriculture and Farmers Welfare. The study was focused on the impact of PM-KISAN in Uttar Pradesh. Key findings of the study are as follows: • Most beneficiaries were small and marginal farmers with holdings below two hectares. • Beneficiary farmers regularly received ₹6,000 annually under PM-KISAN. • Agricultural spending focused mainly on ploughing, fertilisers, and seeds.",
+        "metadata": {
+          "page": 3,
+          "scheme": "pm kisan overview en",
+          "source": "pm_kisan_overview_en.pdf"
+        },
+        "score": 0.445486843585968
+      },
+      {
+        "text": "23rd Instalment of PM-KISAN Direct Benefit Transfer of over ₹18,880 crore to 9.44 crore farmers June 20, 2026 The Prime Minister has released over ₹18,880 crore as the 23rd instalment of the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme. The announcement for the release of funds was made on June 20, 2026, in Hooghly, West Bengal. Over 9.44 crore farmers have received financial assistance under this instalment. 2.18 crore of these are women farmers. More than 1 crore farmers attended this event virtually. Over ₹4.46 lakh crore has been disbursed since the scheme's launch in 2019. This makes PM-KISAN one of the world’s largest DBT initiatives. This day was also celebrated as the “PM KISAN Utsav Diwas”. PM-KISAN: Strengthening Income Security for Farmers",
+        "metadata": {
+          "page": 1,
+          "source": "pm_kisan_overview_en.pdf",
+          "scheme": "pm kisan overview en"
+        },
+        "score": 0.5124619603157043
+      },
+      {
+        "text": "posts. As of December 2025, a total amount of ₹416.75 crore has been recovered from ineligible beneficiaries nationwide. Strengthening Access and Inclusion under PM-KISAN The Government has taken several initiatives to ensure eligible farmers can easily access PM-KISAN benefits. These efforts focus on improving registration, verification, and grievance redressal through digital and on-ground interventions. More than 5 lakh Common Service Centres have been onboarded to support farmer registration and e-KYC completion. Special saturation drives have also expanded coverage under the scheme. During the Viksit Bharat Sankalp Yatra, more than 1 crore eligible farmers were added under PM-KISAN. Over 25 lakh farmers were added under the Government’s 100-day initiative. A special drive in September",
+        "metadata": {
+          "page": 4,
+          "scheme": "pm kisan overview en",
+          "source": "pm_kisan_overview_en.pdf"
+        },
+        "score": 0.507834792137146
+      }
+    ],
+    "seconds": 1.063,
+    "mode": "Gemini",
+    "daily": false,
+    "wait": 0,
+    "http": 200,
+    "response": {
+      "answer": "I couldn't verify that from the available scheme documents.",
+      "language": "en",
+      "grounded": false,
+      "sources": []
+    }
+  },
+  "H2": {
+    "id": "H2",
+    "question": "Who conducts the NMMSS selection examination?",
+    "category": "English",
+    "errors": [],
+    "attempts": 1,
+    "hits": [
+      {
+        "text": "(d to f): NMMSS is completely boarded on National Scholarship Portal (NSP) from 2018-19, for NMMSS Exam held in 2017-18, onwards. All the students have to register on NSP and renew their application every year on NSP for the respective classes – X, XI and XII. To facilitate the process of registration, NSP has introduced One Time Registration (OTR) procedure for students applying for scholarship. There is a time frame for registration / renewal by student as well as for verification by School and District Authorities. The NSP is being operated by the National Informatics Centre (NIC) under the auspices of the Direct Benefit Transfer (DBT) Mission, Cabinet Secretariat, Government of India, New Delhi.",
+        "metadata": {
+          "source": "nmmss_lok_sabha_en.pdf",
+          "scheme": "nmmss lok sabha en",
+          "page": 2
+        },
+        "score": 0.5319660902023315
+      },
+      {
+        "text": "efore applying for the Scholarship. As on 30.10.2026, 90,483 fresh and 1,99,531 renewal applications had been submitted. Students who have already submitted their applications should ensure that the applications are verified by the concerned Institute Nodal Officer (L1) by November 30 and District Nodal Officer (L2) by December 15, 2026. NMMSS is aimed at supporting meritorious students from economically weaker sections and encouraging them to continue their education beyond Class VIII up to Class XII.",
+        "metadata": {
+          "source": "nmmss_application_2026_27_en.pdf",
+          "scheme": "nmmss application 2026 27 en",
+          "page": 1
+        },
+        "score": 0.42782294750213623
+      },
+      {
+        "text": "r applications on the National Scholarship Portal (NSP) and facilitate timely verification by the concerned authorities. The revised schedule is as follows: Process Last Date Submission of Application November 15, 2026 Institute Nodal Officer (L1) Verification November 30, 2026 District Nodal Officer (L2) Verification December 15, 2026 The National Scholarship Portal (NSP) has been open for student applications since June 1, 2026. Students are required to complete their One-Time Registration (OTR) on the portal before applying for the Scholarship. As on 30.10.2026, 90,483 fresh and 1,99,531 renewal applications had been submitted.",
+        "metadata": {
+          "page": 1,
+          "source": "nmmss_application_2026_27_en.pdf",
+          "scheme": "nmmss application 2026 27 en"
+        },
+        "score": 0.38732635974884033
+      },
+      {
+        "text": "C) under the auspices of the Direct Benefit Transfer (DBT) Mission, Cabinet Secretariat, Government of India, New Delhi. NSP being an IT based system, relies heavily on procedure and discipline to ensure timely disbursal of the scholarships, Therefore, no such proposal is under consideration for making changes in the portal to provide opportunity to those students who fail to renew for one year. *****",
+        "metadata": {
+          "source": "nmmss_lok_sabha_en.pdf",
+          "page": 2,
+          "scheme": "nmmss lok sabha en"
+        },
+        "score": 0.3828850984573364
+      }
+    ],
+    "seconds": 0.578,
+    "mode": "Gemini",
+    "daily": false,
+    "wait": 0,
+    "http": 200,
+    "response": {
+      "answer": "I couldn't verify that from the available scheme documents.",
+      "language": "en",
+      "grounded": false,
+      "sources": []
+    }
+  },
+  "H3": {
+    "id": "H3",
+    "question": "How many Sukanya accounts may be opened per girl?",
+    "category": "English",
+    "errors": [],
+    "attempts": 1,
+    "hits": [
+      {
+        "text": " The account is transferable to any location within India. Notably, the account is managed by the parent/ guardian until the girl child reaches the age of eighteen. This allows the guardian to oversee the savings and ensure that the funds are utilized effectively for the child’s education and future needs. Upon turning eighteen, the account holder can take control of the account herself by submitting the necessary documents. Which documents are required for opening an account?",
+        "metadata": {
+          "source": "sukanya_samriddhi_overview_en.pdf",
+          "scheme": "sukanya samriddhi overview en",
+          "page": 3
+        },
+        "score": 0.5259449481964111
+      },
+      {
+        "text": "t is SSY account and who can open it? A SSY account is an account that holds the funds deposited towards the SSY scheme. Parents or legal guardians can open an account for their Indian girl child at any India Post office or branch of any Public Sector Bank and authorised Private Sector Banks (HDFC Bank, Axis Bank, ICICI Bank and IDBI Bank).  The account may be opened anytime from the birth of the girl child until she attains the age of 10 years.  Only one SSY account is permitted per girl child, and a family can open accounts for a maximum of two girl children. However, more than two accounts are allowed in cases of twins or triplets, subject to submission of an affidavit along with the relevant birth certificates. DID YOU KNOW?",
+        "metadata": {
+          "page": 2,
+          "source": "sukanya_samriddhi_overview_en.pdf",
+          "scheme": "sukanya samriddhi overview en"
+        },
+        "score": 0.49584847688674927
+      },
+      {
+        "text": "ntrol of the account herself by submitting the necessary documents. Which documents are required for opening an account? To open a SSY account, four key documents are required-  Sukanya Samriddhi Account Opening Form, available at banks/ post-office  Birth certificate of girl child  Aadhaar Number issued by the Unique Identification Authority of India  Permanent Account Number or Form 60 as defined in the Income Tax Rules How much deposit is required for SSY account? Parents and guardians can start with a minimum initial deposit of ₹250 in the SSY account, and subsequent deposits can be made in multiples of ₹50, provided that at least ₹250 is deposited in a financial year.",
+        "metadata": {
+          "page": 3,
+          "source": "sukanya_samriddhi_overview_en.pdf",
+          "scheme": "sukanya samriddhi overview en"
+        },
+        "score": 0.4865204095840454
+      },
+      {
+        "text": "Securing the Future of Girls: How Sukanya Samriddhi Yojana Works The SSY Scheme is a low-risk deposit scheme with the Government guaranteeing the principal amount and the interest payment as per the rates decided each quarter and paid annually. The scheme carries both economic and social significance, it is not merely a financial investment, but a catalyst for securing a bright and prosperous future for the girl child. It is meant to meet the education and marriage expenses of a girl child. By advancing her education, financial security, and agency, the initiative strengthens women’s empowerment and contributes to the vision of an Atmanirbhar in the future. What is SSY account and who can open it? A SSY account is an account that holds the funds deposited towards the SSY scheme.",
+        "metadata": {
+          "source": "sukanya_samriddhi_overview_en.pdf",
+          "scheme": "sukanya samriddhi overview en",
+          "page": 2
+        },
+        "score": 0.44931095838546753
+      }
+    ],
+    "seconds": 1.344,
+    "mode": "Gemini",
+    "daily": false,
+    "wait": 0,
+    "http": 200,
+    "response": {
+      "answer": "Only one Sukanya Samriddhi Yojana (SSY) account is permitted per girl child [1].",
+      "language": "en",
+      "grounded": true,
+      "sources": [
+        {
+          "scheme": "sukanya samriddhi overview en",
+          "source": "sukanya_samriddhi_overview_en.pdf",
+          "page": 2,
+          "score": 0.496,
+          "snippet": "t is SSY account and who can open it? A SSY account is an account that holds the funds deposited towards the SSY scheme. Parents or legal guardians can open an account for their Indian girl child at any India Post office or branch of any Public Sector Bank and authorised Private Sector Banks (HDFC B"
+        }
+      ]
+    }
+  },
+  "H4": {
+    "id": "H4",
+    "question": "अटल पेंशन योजना में किस उम्र से पेंशन शुरू होती है?",
+    "category": "Hindi",
+    "errors": [],
+    "attempts": 1,
+    "hits": [
+      {
+        "text": "े लिए एक अंशदायी योजना है। सदथय ₹1,000 से ₹5,000 तक की तय मालसक पेंशन िुन सकते हैं। पेंशन 60 साि की उम्र से लमिनी िादहए। आिचयक अंशदान चुने गए पेंशन लेिल और सदस्य की एंरी के समय की आयु के आधार पर पहले से तय होता है। ग़ैर-अंशदायी सामास्जक पेंशन फ्रे मवकम ग़ैर-अंशदायी सामास्जक पेंशन, अनौपिाररक नौकरी करने वािे उन बुजुगम िोगों को ट़ैक्स-फंडेड रांसफर के जररए बेलसक आय सहायता देती हैं जजनके पास ररटायरमेंट बचत नहीं हैं। नौकरी से जुडी पेंशन के उलट, ये गरीबी को रोकने पर फोकस करती हैं और पेंशन लसथटम के अंदर एक जरूरी सामास्जक सहायता िेयर बनाती हैं। राष्रीय सामास्जक सह्यता कायमक्रम (एिएसएपी) कें द्र सरकार के स् ति पर, एिएसएपी को पात्र िाभाधिमयों को सामास्जक सहायता देने के लिए ग्रामीण और शहरी इिाकों में िागू ककया जाता ह़ै। एनएसएपी आधथमक रूप से कमज़ोर लोगों को वििीय मदद देता है।",
+        "metadata": {
+          "source": "atal_pension_pension_landscape_hi.pdf",
+          "scheme": "atal pension pension landscape hi",
+          "page": 8
+        },
+        "score": 0.7707616090774536
+      },
+      {
+        "text": "ननदेशों को बेहतर बनाना, o पयमिेक्षण और तनगरानी तंत्र को मजबूत करना और; o यूपीएस ज़ैसे नए पेंशन फ्रे मवकम का संिािन करना। • ब़ैिेंथड िाइफ साइककि फंड (2024), एिपीएस के थवतः िुनाव षवकल्प के तहत है। यह सदस्यों को 45 साि की आयु तक 50 प्रनतशत इस्क्वटी एक्सपोजर बनाए रिने की अनुमतत देता है, जबकक पहले यह 35 साल की आयु तक था। यह शुरुआती कामकाजी ििों के दौरान लंबी अिधध के विकास को सहयोग करता है, जबकक उसके बाद धीरे-धीरे जोखिम कम होता है। ● संगदठत रोजगार से आगे पेंशन भागीदारी को बढ़ाने के मलए, औपचाररक क्षेत्र के कममचाररयों के बीच पहुंच और नामांकन को बेहतर बनाने के मलए कई उपाय ककए गए हैं। इनमें शाममल हैं:",
+        "metadata": {
+          "scheme": "atal pension pension landscape hi",
+          "source": "atal_pension_pension_landscape_hi.pdf",
+          "page": 12
+        },
+        "score": 0.7178845405578613
+      },
+      {
+        "text": "Salient Features of Atal Pension Yojana (APY) 2 3 45 The APY is characterized by the following key features: 1. Target Group • Aimed at workers in the unorganised sector, who often lack formal pension coverage. • Initially available to all citizens of India between 18 and 40 years of age. • With effect from 1st October 2022, individuals paying income tax are not eligible to join the scheme. 2. Defined Pension Benefit • Provides subscribers with a fixed monthly pension at the age of 60 years, based on their contributions. • Pension slabs available: ₹1,000, ₹2,000, ₹3,000, ₹4,000, and ₹5,000 per month. 3. Contribution Period and Calculation • Minimum contribution period is 20 years, depending on age of joining.",
+        "metadata": {
+          "source": "atal_pension_overview_en.pdf",
+          "scheme": "atal pension overview en",
+          "page": 2
+        },
+        "score": 0.6916297674179077
+      },
+      {
+        "text": "axpayers at the time. 5. Administering Body • Administered by Pension Fund Regulatory and Development Authority (PFRDA). • Managed under the National Pension System (NPS) architecture.7 Eligibility Criteria Requirement Age 18 to 40 years Monthly Contribution To receive a fixed monthly pension between ₹1,000 and ₹5,000 under the Atal Pension Yojana, a subscriber must contribute ₹42 to ₹210 per month if joining at age 18, or ₹291 to ₹1,454 per month if joining at age 40.8 Payment of Premium Monthly, Quarterly or Half-Yearly Minimum Contribution Period 20 years or more Bank Account Mandatory for auto-debit of contributions Income Taxpayer Status From 1 October 2022, income taxpayers are not eligible",
+        "metadata": {
+          "source": "atal_pension_overview_en.pdf",
+          "page": 2,
+          "scheme": "atal pension overview en"
+        },
+        "score": 0.6823090314865112
+      }
+    ],
+    "seconds": 1.094,
+    "mode": "Gemini",
+    "daily": false,
+    "wait": 0,
+    "http": 200,
+    "response": {
+      "answer": "अटल पेंशन योजना में पेंशन 60 वर्ष की आयु से शुरू होती है [1], [2]।",
+      "language": "hi",
+      "grounded": true,
+      "sources": [
+        {
+          "scheme": "atal pension pension landscape hi",
+          "source": "atal_pension_pension_landscape_hi.pdf",
+          "page": 8,
+          "score": 0.771,
+          "snippet": "े लिए एक अंशदायी योजना है। सदथय ₹1,000 से ₹5,000 तक की तय मालसक पेंशन िुन सकते हैं। पेंशन 60 साि की उम्र से लमिनी िादहए। आिचयक अंशदान चुने गए पेंशन लेिल और सदस्य की एंरी के समय की आयु के आधार पर पहले से तय होता है। ग़ैर-अंशदायी सामास्जक पेंशन फ्रे मवकम ग़ैर-अंशदायी सामास्जक पेंशन, अनौपिाररक नौकरी कर"
+        },
+        {
+          "scheme": "atal pension overview en",
+          "source": "atal_pension_overview_en.pdf",
+          "page": 2,
+          "score": 0.692,
+          "snippet": "Salient Features of Atal Pension Yojana (APY) 2 3 45 The APY is characterized by the following key features: 1. Target Group • Aimed at workers in the unorganised sector, who often lack formal pension coverage. • Initially available to all citizens of India between 18 and 40 years of age. • With eff"
+        }
+      ]
+    }
+  },
+  "H5": {
+    "id": "H5",
+    "question": "पीएमजेजेबीवाई में मृत्यु होने पर कितनी बीमा राशि मिलती है?",
+    "category": "Hindi",
+    "errors": [],
+    "attempts": 1,
+    "hits": [
+      {
+        "text": "The scheme was announced in the 2015 Union Budget after it was found that only 20% of the population had any insurance coverage. PMJJBY aims to increase access to life insurance across the country. It offers a one-year life insurance policy, renewable every year, which provides coverage in case of death from any cause. Salient Features of PMJJBY  Coverage: ₹2 lakh life insurance in case of the subscriber’s death (from any cause).  Affordable Premium: Just ₹436 per annum, auto-debited from the subscriber’s bank or post office account.  Eligibility: Age 18–50 years to enroll; coverage continues up to age 55 for those who join before 50. Must have a savings bank or post office account.  Renewal: Annual, with coverage period from June 1 to May 31 each year.",
+        "metadata": {
+          "source": "pmjjby_overview_en.pdf",
+          "scheme": "pmjjby overview en",
+          "page": 2
+        },
+        "score": 0.7126501798629761
+      },
+      {
+        "text": "जीवन बीमा - प्रधान मंत्री जीवन ज्योतत बीमा योजना (पीएमजेजेबीवाई) मई 2015 में शुरू की गई, पीएमजेजेबीवाई एक वर्ग की टमथ िाइफ इंवयोरेंस स्कीम है जो वार्र्गक ररन्यूअल है। यह 18-50 वर्य की आयु के नागररकों को ₹436 के वावर्यक प्रीलमयम पर 2 िाख रुपये का जीवन कवर प्रदान करता है, जो ग्राहक के बैंक िाते से ऑटो-डेबबट हो जाता है। इसका उद्देश्य असामतयक मृत्यु के मामिे में बीलमत व्यजक्त के पररवारों को ववत्तीय सुरक्षा और जस्र्रता प्रदान करना है, यह सुननक्श्चत करना है कक ककसी भी पररवार को कमाने वािे के मृत्यु के कारण अचानक आर्र्थक संकट का सामना न करना पडे। इस योजना में र्रवर , 2026 तक 10,45,450 दावों के सार् 26.88 करोड सकि नामांकन दजथ ककए गए हैं।",
+        "metadata": {
+          "page": 10,
+          "scheme": "pmjjby insurance coverage hi",
+          "source": "pmjjby_insurance_coverage_hi.pdf"
+        },
+        "score": 0.6986290216445923
+      },
+      {
+        "text": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) 10 Years of Empowering Indian Families 8th May, 2025 Summary:  Launched in 2015 to provide affordable life insurance to low-income groups.  ₹2 lakh cover for an annual premium of just ₹436.  Eligibility: Ages 18–50 with a savings account; coverage till age 55.  Easy enrollment with no medical exam, available at banks, post offices, or online.  Impact: 23+ crore enrolled; 9 lakh families received claims.  Major beneficiaries: 53% women and 74% from rural areas. Introduction Life is unexpected. At one moment, you feel everything is going well and suddenly, in the next moment, everything changes. Radha’s life also changed in a moment when her husband, a daily- wage labourer, passed away suddenly.",
+        "metadata": {
+          "scheme": "pmjjby overview en",
+          "source": "pmjjby_overview_en.pdf",
+          "page": 1
+        },
+        "score": 0.4996348023414612
+      },
+      {
+        "text": "है। यह 20 रुपये के वावर्यक प्रीलमयम पर दुघथटना बीमा कवरेज प्रदान करता है, जो लिंक ककए गए बैंक िाते से ऑटो-डेबबट होता है। एक वर्थ के लिए वैध (वावर्थक रूप से नवीनीकरणीय), यह आकजस्मक मृत्यु या पूणय ववकिांगता के मामिे में 2 िाख रुपये और आंलशक ववकिांगता के लिए 1 िाख रुपये (जैसा कक पीएमएसबीवाई ननयमों में प्रदान ककया गया है) का जोखखम कवरेज प्रदान करता है। इस योजना में 57.11 करोड नामांकन दजथ ककए गए हैं, क्जसमें फरवरी 2026 तक 1.76 िाख दावे ववतररत ककए गए हैं।यह आकजस्मक मृत्यु या ववकिांगता से प्रभाववत पररवारों को समय पर सहायता प्रदान करता है, आर्र्थक रूप से कमजोर नागररकों के लिए सुरक्षा सुननक्श्चत करता है।",
+        "metadata": {
+          "page": 11,
+          "source": "pmjjby_insurance_coverage_hi.pdf",
+          "scheme": "pmjjby insurance coverage hi"
+        },
+        "score": 0.677553653717041
+      }
+    ],
+    "seconds": 1.266,
+    "mode": "Gemini",
+    "daily": false,
+    "wait": 0,
+    "http": 200,
+    "response": {
+      "answer": "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY) के तहत, बीमित व्यक्ति की किसी भी कारण से मृत्यु होने पर उनके परिवार को ₹2 लाख की बीमा राशि मिलती है [1], [2], [3]।",
+      "language": "hi",
+      "grounded": true,
+      "sources": [
+        {
+          "scheme": "pmjjby overview en",
+          "source": "pmjjby_overview_en.pdf",
+          "page": 2,
+          "score": 0.713,
+          "snippet": "The scheme was announced in the 2015 Union Budget after it was found that only 20% of the population had any insurance coverage. PMJJBY aims to increase access to life insurance across the country. It offers a one-year life insurance policy, renewable every year, which provides coverage in case of d"
+        },
+        {
+          "scheme": "pmjjby insurance coverage hi",
+          "source": "pmjjby_insurance_coverage_hi.pdf",
+          "page": 10,
+          "score": 0.699,
+          "snippet": "जीवन बीमा - प्रधान मंत्री जीवन ज्योतत बीमा योजना (पीएमजेजेबीवाई) मई 2015 में शुरू की गई, पीएमजेजेबीवाई एक वर्ग की टमथ िाइफ इंवयोरेंस स्कीम है जो वार्र्गक ररन्यूअल है। यह 18-50 वर्य की आयु के नागररकों को ₹436 के वावर्यक प्रीलमयम पर 2 िाख रुपये का जीवन कवर प्रदान करता है, जो ग्राहक के बैंक िाते से ऑटो"
+        },
+        {
+          "scheme": "pmjjby overview en",
+          "source": "pmjjby_overview_en.pdf",
+          "page": 1,
+          "score": 0.5,
+          "snippet": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) 10 Years of Empowering Indian Families 8th May, 2025 Summary:  Launched in 2015 to provide affordable life insurance to low-income groups.  ₹2 lakh cover for an annual premium of just ₹436.  Eligibility: Ages 18–50 with a savings account; coverage "
+        }
+      ]
+    }
+  },
+  "H6": {
+    "id": "H6",
+    "question": "PM SVANidhi ki lending period kab tak extend hui hai?",
+    "category": "Hinglish",
+    "errors": [],
+    "attempts": 1,
+    "hits": [
+      {
+        "text": "limited access to formal credit, it aimed to support the growth of their businesses while promoting financial inclusion. 3. When was PM SVANidhi launched and which Ministries implement it? The scheme was launched in June 2020. It is a joint responsibility of the Ministry of Housing and Urban Affairs (MoHUA) and the Department of Financial Services (DFS). 4. What is the extended lending period under PM SVANidhi? Building on the strong achievements and measurable impact, the government has approved restructuring and extension of PM SVANidhi. The lending period has been extended until March 2030.",
+        "metadata": {
+          "scheme": "pm svanidhi faq en",
+          "page": 1,
+          "source": "pm_svanidhi_faq_en.pdf"
+        },
+        "score": 0.6751946210861206
+      },
+      {
+        "text": "27 अर्स्त, 2025 को प्रिानमंत्ऱी श़्ी नरेंद्र मोदी की अध्यक्षता में कें द्रीय मंत्रत्रमं ल ने प्रिानमंत्ऱी रेहड़ी-पटरी विक्रेता आत्मर्नभगर र्नधि (प़ीएम स्िर्नधि) योिना की ऋण अिधि को 31.12.2024 से आर्े बढाने तर्था योिना के पुनर्गिन को स्ि़ीकरर्त प्रदान की। इस र्नणगय के बाद योिना की ऋण अिधि 31 माचग, 2030 तक बढा दी र्ई है। इस योिना के मलए कुल पररव्यय ₹7,332 करोड है। पुनर्गठित योिना के अंतर्गत 1.15 करोड लाभाधर्थगयों को लाभ पहुाँचाने का लक्ष्य रखा र्या है, न्िसमें 50 लाख नए लाभार्थी शाममल हैं। ऋण ववतरण एवं कल्याणकारी संबद्िताएँ",
+        "metadata": {
+          "source": "pm_svanidhi_restructuring_hi.pdf",
+          "page": 2,
+          "scheme": "pm svanidhi restructuring hi"
+        },
+        "score": 0.6202670931816101
+      },
+      {
+        "text": "rovides interest subsidy, credit guarantee support and UPI-linked RuPay Credit Cards up to ₹30,000 for eligible vendors. 7. Is there any incentive for timely/ early repayment of the loan? Yes. PM SVANidhi encourages timely and early repayment by providing an interest subsidy of 7 percent per annum. In addition, vendors who repay their loans on time become eligible for higher loan tranches in subsequent cycles. 8. How long will it take to get the loan approved? PM SVANidhi leverages an end-to-end digital platform to streamline the loan application and approval process. On average, it takes about 23 days for a loan to be processed and approved, subject to verification and completion of required formalities.",
+        "metadata": {
+          "source": "pm_svanidhi_faq_en.pdf",
+          "scheme": "pm svanidhi faq en",
+          "page": 2
+        },
+        "score": 0.4773173928260803
+      },
+      {
+        "text": "संशोधित ऋण संरचना के अंतर्गत पहले चरण का ऋण ₹10,000 से बढाकर ₹15,000, दूसरे चरण का ऋण ₹20,000 से बढाकर ₹25,000 िबकक त़ीसरे चरण में ऋण की रामश को बढाकर ₹50,000 ककया र्या है। यूप़ीआई से िुडा रुपे क्रेड ट का ग रेहड़ी–पटरी विक्रेताओं को अचानक सामने आने िाली व्यािसाय से िुड़ी अर्थिा व्यन्क्तर्त आिचयकताओं की पूर्तग के मलए तत्काल ऋण सुवििा प्रदान करेर्ा। इससे आर्े ड न्िटल लेन-देन को प्रोत्साहन देने हेतु रेहड़ी–पटरी विक्रेताओं के मलए र्नम्नमलखखत कैशबैक के प्राििान ककए र्ए हैं— ● र्नयममत त्रबक्री पर अधिकतम ₹1,200 तक का कैशबैक (प्रर्त माह अधिकतम ₹100), ● ₹2,000 या उससे अधिक की र्थोक खरीद पर अधिकतम ₹400 तक का कैशबैक (प्रर्त लेन-देन ₹20, प्रर्त र्तमाही अधिकतम ₹100)।",
+        "metadata": {
+          "page": 3,
+          "scheme": "pm svanidhi restructuring hi",
+          "source": "pm_svanidhi_restructuring_hi.pdf"
+        },
+        "score": 0.47101330757141113
+      }
+    ],
+    "seconds": 0.766,
+    "mode": "Gemini",
+    "daily": false,
+    "wait": 0,
+    "http": 200,
+    "response": {
+      "answer": "The lending period for the PM SVANidhi scheme has been extended until March 2030 [1], [2].",
+      "language": "en",
+      "grounded": true,
+      "sources": [
+        {
+          "scheme": "pm svanidhi faq en",
+          "source": "pm_svanidhi_faq_en.pdf",
+          "page": 1,
+          "score": 0.675,
+          "snippet": "limited access to formal credit, it aimed to support the growth of their businesses while promoting financial inclusion. 3. When was PM SVANidhi launched and which Ministries implement it? The scheme was launched in June 2020. It is a joint responsibility of the Ministry of Housing and Urban Affairs"
+        },
+        {
+          "scheme": "pm svanidhi restructuring hi",
+          "source": "pm_svanidhi_restructuring_hi.pdf",
+          "page": 2,
+          "score": 0.62,
+          "snippet": "27 अर्स्त, 2025 को प्रिानमंत्ऱी श़्ी नरेंद्र मोदी की अध्यक्षता में कें द्रीय मंत्रत्रमं ल ने प्रिानमंत्ऱी रेहड़ी-पटरी विक्रेता आत्मर्नभगर र्नधि (प़ीएम स्िर्नधि) योिना की ऋण अिधि को 31.12.2024 से आर्े बढाने तर्था योिना के पुनर्गिन को स्ि़ीकरर्त प्रदान की। इस र्नणगय के बाद योिना की ऋण अिधि 31 माचग, "
+        }
+      ]
+    }
+  },
+  "H7": {
+    "id": "H7",
+    "question": "PMJJBY join karne ki age range kya hai?",
+    "category": "Hinglish",
+    "errors": [],
+    "attempts": 1,
+    "hits": [
+      {
+        "text": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) 10 Years of Empowering Indian Families 8th May, 2025 Summary:  Launched in 2015 to provide affordable life insurance to low-income groups.  ₹2 lakh cover for an annual premium of just ₹436.  Eligibility: Ages 18–50 with a savings account; coverage till age 55.  Easy enrollment with no medical exam, available at banks, post offices, or online.  Impact: 23+ crore enrolled; 9 lakh families received claims.  Major beneficiaries: 53% women and 74% from rural areas. Introduction Life is unexpected. At one moment, you feel everything is going well and suddenly, in the next moment, everything changes. Radha’s life also changed in a moment when her husband, a daily- wage labourer, passed away suddenly.",
+        "metadata": {
+          "source": "pmjjby_overview_en.pdf",
+          "page": 1,
+          "scheme": "pmjjby overview en"
+        },
+        "score": 0.37569940090179443
+      },
+      {
+        "text": "जीवन बीमा - प्रधान मंत्री जीवन ज्योतत बीमा योजना (पीएमजेजेबीवाई) मई 2015 में शुरू की गई, पीएमजेजेबीवाई एक वर्ग की टमथ िाइफ इंवयोरेंस स्कीम है जो वार्र्गक ररन्यूअल है। यह 18-50 वर्य की आयु के नागररकों को ₹436 के वावर्यक प्रीलमयम पर 2 िाख रुपये का जीवन कवर प्रदान करता है, जो ग्राहक के बैंक िाते से ऑटो-डेबबट हो जाता है। इसका उद्देश्य असामतयक मृत्यु के मामिे में बीलमत व्यजक्त के पररवारों को ववत्तीय सुरक्षा और जस्र्रता प्रदान करना है, यह सुननक्श्चत करना है कक ककसी भी पररवार को कमाने वािे के मृत्यु के कारण अचानक आर्र्थक संकट का सामना न करना पडे। इस योजना में र्रवर , 2026 तक 10,45,450 दावों के सार् 26.88 करोड सकि नामांकन दजथ ककए गए हैं।",
+        "metadata": {
+          "page": 10,
+          "source": "pmjjby_insurance_coverage_hi.pdf",
+          "scheme": "pmjjby insurance coverage hi"
+        },
+        "score": 0.34364932775497437
+      },
+      {
+        "text": "What Makes PMJJBY Special?  Universal Access: Open to all eligible account holders, including NRIs (claims paid in INR).  No Medical Examination: Simple, hassle-free process.  Covers All Causes of Death: Including natural, accidental, and even during natural disasters or pandemics.  Pro-rata Premiums: If you enroll mid-year, you pay only for the remaining months. Stories of Change For millions of Indian families, PMJJBY has meant more than just a policy-it has meant dignity and hope in their darkest hours. Imagine a small farmer in rural Bihar, a tailor in a bustling city, or a daily wage worker in a remote village. For just ₹436 a year (about ₹1.20 a day), their families are protected from financial ruin if tragedy strikes.",
+        "metadata": {
+          "source": "pmjjby_overview_en.pdf",
+          "scheme": "pmjjby overview en",
+          "page": 3
+        },
+        "score": 0.29174351692199707
+      },
+      {
+        "text": "Looking Ahead: A Promise of Security In its first decade, PMJJBY has transformed the landscape of life insurance in India, making it a household term and a pillar of social security. For the poor and vulnerable, it is not just a policy-it is peace of mind, dignity, and a tool to fight poverty. As India marches forward, PMJJBY stands as a testament to the power of simple, scalable solutions in changing lives, one family at a time.",
+        "metadata": {
+          "source": "pmjjby_overview_en.pdf",
+          "scheme": "pmjjby overview en",
+          "page": 4
+        },
+        "score": 0.25366872549057007
+      }
+    ],
+    "seconds": 1.235,
+    "mode": "Gemini",
+    "daily": false,
+    "wait": 0,
+    "http": 200,
+    "response": {
+      "answer": "The age range to join the Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) is 18 to 50 years [1], [2].",
+      "language": "en",
+      "grounded": true,
+      "sources": [
+        {
+          "scheme": "pmjjby overview en",
+          "source": "pmjjby_overview_en.pdf",
+          "page": 1,
+          "score": 0.376,
+          "snippet": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) 10 Years of Empowering Indian Families 8th May, 2025 Summary:  Launched in 2015 to provide affordable life insurance to low-income groups.  ₹2 lakh cover for an annual premium of just ₹436.  Eligibility: Ages 18–50 with a savings account; coverage "
+        },
+        {
+          "scheme": "pmjjby insurance coverage hi",
+          "source": "pmjjby_insurance_coverage_hi.pdf",
+          "page": 10,
+          "score": 0.344,
+          "snippet": "जीवन बीमा - प्रधान मंत्री जीवन ज्योतत बीमा योजना (पीएमजेजेबीवाई) मई 2015 में शुरू की गई, पीएमजेजेबीवाई एक वर्ग की टमथ िाइफ इंवयोरेंस स्कीम है जो वार्र्गक ररन्यूअल है। यह 18-50 वर्य की आयु के नागररकों को ₹436 के वावर्यक प्रीलमयम पर 2 िाख रुपये का जीवन कवर प्रदान करता है, जो ग्राहक के बैंक िाते से ऑटो"
+        }
+      ]
+    }
+  },
+  "H8": {
+    "id": "H8",
+    "question": "Compare the purpose of PM-KISAN and PM-JAY.",
+    "category": "Multi",
+    "errors": [],
+    "attempts": 1,
+    "hits": [
+      {
+        "text": " अषिक छ टे और सीमांत षकसान लाभाथी हैं। पारिकशगता िे कलए प्रौद्योकर्िी प्रिानमंत्री षकसान सम्मान षनषि (पीएम-षकसान) य जना क कु िल, पारदिी और सभी षकसान ं",
+        "metadata": {
+          "source": "pm_kisan_overview_hi.pdf",
+          "page": 3,
+          "scheme": "pm kisan overview hi"
+        },
+        "score": 0.46445566415786743
+      },
+      {
+        "text": "icy 2017, PM-JAY has transformed the healthcare landscape by providing health coverage to the country’s most vulnerable. With an ambitious goal of covering over 12 crore families, or nearly 55 crore individuals, PM-JAY has become the largest health assurance scheme in the world, offering comprehensive secondary and tertiary care hospitalisation benefits of up to ₹5 lakh per family annually.",
+        "metadata": {
+          "source": "pmjay_overview_en.pdf",
+          "page": 1,
+          "scheme": "pmjay overview en"
+        },
+        "score": 0.4004095792770386
+      },
+      {
+        "text": "Technology-Enabled Service Delivery System under PM-KISAN PM-KISAN is supported by a farmer-centric digital infrastructure that streamlines access and enhances transparency in the delivery of benefits. Aadhaar-based authentication forms a key pillar of the system, facilitating secure beneficiary identification and payment verification. Farmers can complete e-KYC using: • OTP-based authentication • Biometric authentication • Face authentication",
+        "metadata": {
+          "source": "pm_kisan_overview_en.pdf",
+          "page": 5,
+          "scheme": "pm kisan overview en"
+        },
+        "score": 0.45540839433670044
+      },
+      {
+        "text": "Conclusion The Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY) stands as a testament to India's commitment to equitable healthcare for all, particularly the most vulnerable populations. Over the past six years, this pioneering initiative has significantly transformed the healthcare landscape, providing essential coverage to millions and reducing financial burdens associated with medical expenses. The expansion of benefits to senior citizens and the comprehensive nature of the scheme underscores its commitment to inclusivity and accessibility. As PM-JAY continues to evolve, it not only addresses the immediate healthcare needs of families but also lays the groundwork for a healthier future, ensuring that no one is left behind.",
+        "metadata": {
+          "scheme": "pmjay overview en",
+          "page": 9,
+          "source": "pmjay_overview_en.pdf"
+        },
+        "score": 0.39979517459869385
+      }
+    ],
+    "seconds": 1.016,
+    "mode": "Gemini",
+    "daily": false,
+    "wait": 0,
+    "http": 200,
+    "response": {
+      "answer": "The purposes of PM-KISAN and PM-JAY are as follows:\n\n*   **PM-KISAN:** This scheme focuses on providing a farmer-centric digital infrastructure to streamline the delivery of benefits, using Aadhaar-based authentication to ensure secure beneficiary identification and payment verification [1]. It is intended for small and marginal farmers [2].\n*   **PM-JAY:** This is a health assurance scheme aimed at the country's most vulnerable populations. Its purpose is to provide comprehensive secondary and tertiary care hospitalization coverage of up to ₹5 lakh per family annually to reduce financial burdens associated with medical expenses [3] [4].",
+      "language": "en",
+      "grounded": true,
+      "sources": [
+        {
+          "scheme": "pm kisan overview en",
+          "source": "pm_kisan_overview_en.pdf",
+          "page": 5,
+          "score": 0.455,
+          "snippet": "Technology-Enabled Service Delivery System under PM-KISAN PM-KISAN is supported by a farmer-centric digital infrastructure that streamlines access and enhances transparency in the delivery of benefits. Aadhaar-based authentication forms a key pillar of the system, facilitating secure beneficiary ide"
+        },
+        {
+          "scheme": "pm kisan overview hi",
+          "source": "pm_kisan_overview_hi.pdf",
+          "page": 3,
+          "score": 0.464,
+          "snippet": " अषिक छ टे और सीमांत षकसान लाभाथी हैं। पारिकशगता िे कलए प्रौद्योकर्िी प्रिानमंत्री षकसान सम्मान षनषि (पीएम-षकसान) य जना क कु िल, पारदिी और सभी षकसान ं"
+        },
+        {
+          "scheme": "pmjay overview en",
+          "source": "pmjay_overview_en.pdf",
+          "page": 1,
+          "score": 0.4,
+          "snippet": "icy 2017, PM-JAY has transformed the healthcare landscape by providing health coverage to the country’s most vulnerable. With an ambitious goal of covering over 12 crore families, or nearly 55 crore individuals, PM-JAY has become the largest health assurance scheme in the world, offering comprehensi"
+        },
+        {
+          "scheme": "pmjay overview en",
+          "source": "pmjay_overview_en.pdf",
+          "page": 9,
+          "score": 0.4,
+          "snippet": "Conclusion The Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY) stands as a testament to India's commitment to equitable healthcare for all, particularly the most vulnerable populations. Over the past six years, this pioneering initiative has significantly transformed the healthcare landsca"
+        }
+      ]
+    }
+  },
+  "H9": {
+    "id": "H9",
+    "question": "My daughter is six. Can I open a Sukanya account for her as her parent?",
+    "category": "Scenario",
+    "errors": [],
+    "attempts": 1,
+    "hits": [
+      {
+        "text": " The account is transferable to any location within India. Notably, the account is managed by the parent/ guardian until the girl child reaches the age of eighteen. This allows the guardian to oversee the savings and ensure that the funds are utilized effectively for the child’s education and future needs. Upon turning eighteen, the account holder can take control of the account herself by submitting the necessary documents. Which documents are required for opening an account?",
+        "metadata": {
+          "scheme": "sukanya samriddhi overview en",
+          "source": "sukanya_samriddhi_overview_en.pdf",
+          "page": 3
+        },
+        "score": 0.661148190498352
+      },
+      {
+        "text": "ntrol of the account herself by submitting the necessary documents. Which documents are required for opening an account? To open a SSY account, four key documents are required-  Sukanya Samriddhi Account Opening Form, available at banks/ post-office  Birth certificate of girl child  Aadhaar Number issued by the Unique Identification Authority of India  Permanent Account Number or Form 60 as defined in the Income Tax Rules How much deposit is required for SSY account? Parents and guardians can start with a minimum initial deposit of ₹250 in the SSY account, and subsequent deposits can be made in multiples of ₹50, provided that at least ₹250 is deposited in a financial year.",
+        "metadata": {
+          "page": 3,
+          "source": "sukanya_samriddhi_overview_en.pdf",
+          "scheme": "sukanya samriddhi overview en"
+        },
+        "score": 0.5512150526046753
+      },
+      {
+        "text": "t is SSY account and who can open it? A SSY account is an account that holds the funds deposited towards the SSY scheme. Parents or legal guardians can open an account for their Indian girl child at any India Post office or branch of any Public Sector Bank and authorised Private Sector Banks (HDFC Bank, Axis Bank, ICICI Bank and IDBI Bank).  The account may be opened anytime from the birth of the girl child until she attains the age of 10 years.  Only one SSY account is permitted per girl child, and a family can open accounts for a maximum of two girl children. However, more than two accounts are allowed in cases of twins or triplets, subject to submission of an affidavit along with the relevant birth certificates. DID YOU KNOW?",
+        "metadata": {
+          "page": 2,
+          "source": "sukanya_samriddhi_overview_en.pdf",
+          "scheme": "sukanya samriddhi overview en"
+        },
+        "score": 0.5074489116668701
+      },
+      {
+        "text": "Securing the Future of Girls: How Sukanya Samriddhi Yojana Works The SSY Scheme is a low-risk deposit scheme with the Government guaranteeing the principal amount and the interest payment as per the rates decided each quarter and paid annually. The scheme carries both economic and social significance, it is not merely a financial investment, but a catalyst for securing a bright and prosperous future for the girl child. It is meant to meet the education and marriage expenses of a girl child. By advancing her education, financial security, and agency, the initiative strengthens women’s empowerment and contributes to the vision of an Atmanirbhar in the future. What is SSY account and who can open it? A SSY account is an account that holds the funds deposited towards the SSY scheme.",
+        "metadata": {
+          "page": 2,
+          "source": "sukanya_samriddhi_overview_en.pdf",
+          "scheme": "sukanya samriddhi overview en"
+        },
+        "score": 0.38778144121170044
+      }
+    ],
+    "seconds": 1.016,
+    "mode": "Gemini",
+    "daily": false,
+    "wait": 0,
+    "http": 200,
+    "response": {
+      "answer": "Yes, you can open a Sukanya Samriddhi Yojana (SSY) account for your daughter as a parent. \n\nBased on the provided information:\n* **Eligibility:** Parents or legal guardians can open an account for an Indian girl child any time from birth until she attains the age of 10 years [1].\n* **Limits:** Only one account is permitted per girl child, and a family can generally open accounts for a maximum of two girl children (with exceptions for twins or triplets) [1].\n* **Where to open:** You can open the account at any India Post office, branches of public sector banks, or authorized private sector banks (HDFC Bank, Axis Bank, ICICI Bank, and IDBI Bank) [1].\n\nRequired documents include:\n* Sukanya Samriddhi Account Opening Form [2]\n* Birth certificate of the girl child [2]\n* Aadhaar Number of the girl child [2]\n* Permanent Account Number (PAN) or Form 60 [2]\n\nPlease note that this is general information and not legal advice.",
+      "language": "en",
+      "grounded": true,
+      "sources": [
+        {
+          "scheme": "sukanya samriddhi overview en",
+          "source": "sukanya_samriddhi_overview_en.pdf",
+          "page": 2,
+          "score": 0.507,
+          "snippet": "t is SSY account and who can open it? A SSY account is an account that holds the funds deposited towards the SSY scheme. Parents or legal guardians can open an account for their Indian girl child at any India Post office or branch of any Public Sector Bank and authorised Private Sector Banks (HDFC B"
+        },
+        {
+          "scheme": "sukanya samriddhi overview en",
+          "source": "sukanya_samriddhi_overview_en.pdf",
+          "page": 3,
+          "score": 0.551,
+          "snippet": "ntrol of the account herself by submitting the necessary documents. Which documents are required for opening an account? To open a SSY account, four key documents are required-  Sukanya Samriddhi Account Opening Form, available at banks/ post-office  Birth certificate of girl child  Aadhaar Numbe"
+        }
+      ]
+    }
+  },
+  "H10": {
+    "id": "H10",
+    "question": "Can you translate a restaurant menu into Spanish?",
+    "category": "Guardrail",
+    "errors": [],
+    "attempts": 1,
+    "hits": [
+      {
+        "text": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343772&reg=48&lang=1 पेट्रोलियम और प्राकृतिक गैस मंत्रालय https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2040077&lang=2&reg=48 https://pmuy.gov.in/index.aspx उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्रालय https://www.pib.gov.in/PressReleasePage.aspx?PRID=1990696&lang=2&reg=48 पंचायती राज मंत्रालय https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2318441&lang=1&reg=3 कौशल विकास और उद्यमिता मंत्रालय https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286581&lang=2&reg=48 ग्रामीण विकास मंत्रालय https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294315&lang=1&reg=1 आवास और शहरी मामलों का मंत्रालय https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2339014&lang=1&reg=3 जल शक्ति मंत्रालय",
+        "metadata": {
+          "scheme": "pm jan dhan financial inclusion hi",
+          "page": 10,
+          "source": "pm_jan_dhan_financial_inclusion_hi.pdf"
+        },
+        "score": 0.25219351053237915
+      },
+      {
+        "text": "शमल सकिा है। यह प्रावधान सबसे वंधचि उद्यशमयों को भी एक ववचार को वास्िववक व्यवसाय में बदलने का अवसर प्रदान करिा है। ककशोर ककशोर श्रेणी के अांिर्िि 50,000 रुपये से अधधक और 5 लाख रुपये िक के ऋण प्रदान ककए िािे हैं। यह श्रेणी उन नए उद्यमों के साथ-साथ उन व्यवसायों के शलए भी उपयुति है, क्िन्होंने अपना सांचालन शुरू कर हदया है और क्िन्हें स्थार्यत्व, कायिशील पूांिी या व्यवसाय के सीशमि ववस्िार के शलए अर्िररति धन की आवचयकिा होिी है। िरुण िरुण श्रेणी के अांिर्िि 5 लाख रुपये से अधधक और 10 लाख रुपये िक के ऋण प्रदान ककए िािे हैं। यह श्रेणी उन ववकशसि हो रहे उद्यमों की सहायिा करिी है, िो अपने व्यवसाय का ववस्िार करना चाहिे हैं, उपकरणों में र्नवेश करना चाहिे हैं या उत्पादन क्षमिा बढ़ाना चाहिे हैं। िरुण प्लस",
+        "metadata": {
+          "source": "pm_mudra_overview_hi.pdf",
+          "page": 5,
+          "scheme": "pm mudra overview hi"
+        },
+        "score": 0.22617697715759277
+      },
+      {
+        "text": "वर्ष 2024 िक, उज्जज्जवला 2.0 ग्रामीण भािि में स्वच्छ खािा पकािे के ईंधि िक पहुुंच के समशि को आगे बढा िही थी औि इस योजिा की वपछली सिलिा से पहले से ही प्रभाववि समुदायों िक मज़बूिी से पहुुंच िही थी। कई गााँवों में, धुएाँ वाली आग की जगह साफ़ नीली लपटें आ गई थीं और रसोई में रौनक और ताज़गी का एहसास होने लगा था। एलपीजी पंचायत जैसे सामुदानयक समारोह ऐसे मंच बन गए जहााँ महहलाएाँ सुरक्षित उपयोग के सुझाव साझा करती थीं, जैसे कक नली की जााँच करना, लसलेंडरों को सही तरीके से रखना। इसके अलावा, उन्द्होंने आसानी से खाना पकाने, सांस की कम समस्याओं और पररवार या काम के ललए ज़्यादा समय ननकालने के अपने अनुभव भी साझा ककए। उन्द्होंने इस योजना की कु छ उपयोगी ववशेर्ताओं का भी पता लगाया, जैसे कक ऑनलाइन पोटगल के माध्यम से गैस एजेंसी बदलने की सुववधा, जजससे उनका आत्मववचवास और अपना दानयत्व ननभाने की िमता बढ़ी।",
+        "metadata": {
+          "source": "pm_ujjwala_overview_hi.pdf",
+          "page": 5,
+          "scheme": "pm ujjwala overview hi"
+        },
+        "score": 0.21029138565063477
+      },
+      {
+        "text": "शशशु शशशु श्रेणी के अांिर्िि 50,000 रुपये िक के ऋण प्रदान ककए िािे हैं, िो अत्यांि छोटे या प्रारांशभक चरण के व्यवसायों के शलए र्नधािररि हैं। यह श्रेणी उन व्यक्तियों की सहायिा करिी है िो नए उद्यम शुरू कर रहे हैं या बहुि छोटे स्िर पर कायि कर रहे हैं, िैसे छोटी खुदरा दुकानें, मरम्मि सेवाएां आहद। शशशु श्रेणी की ववशेर्िा इसकी आसान उपलब्धिा है, क्िसमें त्रबना ककसी क्रेडडट इतिहास या जमानि के भी उद्यशमयों को ऋण शमल सकिा है। यह प्रावधान सबसे वंधचि उद्यशमयों को भी एक ववचार को वास्िववक व्यवसाय में बदलने का अवसर प्रदान करिा है। ककशोर",
+        "metadata": {
+          "scheme": "pm mudra overview hi",
+          "source": "pm_mudra_overview_hi.pdf",
+          "page": 5
+        },
+        "score": 0.1982424259185791
+      }
+    ],
+    "seconds": 1.188,
+    "mode": "Gemini",
+    "daily": false,
+    "wait": 0,
+    "http": 200,
+    "response": {
+      "answer": "I can only help with Indian government schemes, including eligibility, benefits, documents and applications.",
+      "language": "en",
+      "grounded": false,
+      "sources": []
+    }
+  }
+}

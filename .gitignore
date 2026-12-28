@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+.venv/
+__pycache__/
+.pytest_cache/
+data/chroma/
+eval/results.json
+*.pyc
