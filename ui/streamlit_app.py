@@ -22,9 +22,14 @@ EXAMPLES = [
 
 @st.cache_resource(show_spinner="Loading models...")
 def _pipeline():
+    from app.ingest import ingest
     from app.rag import RAGPipeline
 
-    return RAGPipeline()
+    pipeline = RAGPipeline()
+    if pipeline.store.count() == 0:
+        with st.spinner("Indexing scheme documents for the first time..."):
+            ingest(settings=pipeline.settings, embedder=pipeline.embedder, store=pipeline.store)
+    return pipeline
 
 
 def ask_backend(question: str, top_k: int) -> dict:
